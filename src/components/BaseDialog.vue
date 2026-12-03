@@ -70,7 +70,9 @@ function handleCancel(): void {
     display: flex;
     flex-direction: column;
     max-height: 80vh;
-    margin: 0 !important;
+
+    /* 覆盖组件默认上边距；align-center 依赖 margin: auto 在 flex 遮罩里居中 */
+    margin: auto !important;
     overflow: hidden;
 }
 
@@ -81,8 +83,7 @@ function handleCancel(): void {
 .tf-base-dialog .el-dialog__body {
     flex: 1;
     min-height: 0;
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow: hidden auto;
 }
 
 .tf-base-dialog .el-dialog__footer {
