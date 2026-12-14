@@ -4,7 +4,17 @@ export default {
         'at-rule-no-unknown': [
             true,
             {
-                ignoreAtRules: ['tailwind', 'apply', 'variants', 'responsive', 'screen', 'use', 'forward'],
+                ignoreAtRules: [
+                    'tailwind',
+                    'apply',
+                    'variants',
+                    'responsive',
+                    'screen',
+                    'use',
+                    'for',
+                    'each',
+                    'return',
+                ],
             },
         ],
     },
