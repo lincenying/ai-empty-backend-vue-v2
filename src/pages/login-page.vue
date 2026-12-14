@@ -70,7 +70,7 @@
 </template>
 
 <script setup lang="ts">
-import type { FormInstance, FormRules } from 'element-plus'
+import type { FormInstance, FormRules } from 'element-plus/es/components/form/index'
 import { Lock, User } from '@element-plus/icons-vue'
 import { useBranding } from '@/composables/use-branding'
 import PortalHeader from '@/layouts/components/portal-header.vue'

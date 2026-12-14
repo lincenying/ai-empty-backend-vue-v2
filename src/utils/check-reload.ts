@@ -1,4 +1,4 @@
-import type { ElNotification } from 'element-plus'
+import type { ElNotification } from 'element-plus/es/components/notification/index'
 
 interface TimestampData {
     timestamp: string | number

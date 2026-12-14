@@ -1,11 +1,9 @@
 import type { App } from 'vue'
 
-import {
-    ElLoading as _ElLoading,
-    ElMessage as _ElMessage,
-    ElMessageBox as _ElMessageBox,
-    ElNotification as _ElNotification,
-} from 'element-plus'
+import { ElLoading as _ElLoading } from 'element-plus/es/components/loading/index'
+import { ElMessageBox as _ElMessageBox } from 'element-plus/es/components/message-box/index'
+import { ElMessage as _ElMessage } from 'element-plus/es/components/message/index'
+import { ElNotification as _ElNotification } from 'element-plus/es/components/notification/index'
 
 import NProgress from 'nprogress'
 import emitter from '@/composables/emitter'

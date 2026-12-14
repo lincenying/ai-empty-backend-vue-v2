@@ -1,7 +1,7 @@
 import type { FetchOptions } from 'ofetch'
 import type { Methods, ServiceType } from '@/types/fetch.types'
 import { isFormData, objToCookies } from '@lincy/utils'
-import { ElMessage } from 'element-plus'
+import { ElMessage } from 'element-plus/es/components/message/index'
 import { ofetch } from 'ofetch'
 import qs from 'qs'
 import emitter from '@/composables/emitter'

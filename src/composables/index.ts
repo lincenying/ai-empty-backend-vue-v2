@@ -1,4 +1,3 @@
-import type { AnyFn } from '@vueuse/core'
 import ls from 'store2'
 import { getCurrentInstance, onMounted, ref } from 'vue'
 import { onBeforeRouteLeave, useRoute } from 'vue-router'

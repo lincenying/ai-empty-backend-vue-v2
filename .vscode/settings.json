@@ -1,3 +1,11 @@
 {
-  "unocss.remToPxRatio": 100
+  "unocss.remToPxRatio": 100,
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "js/ts.tsserver.automaticTypeAcquisition.enabled": false,
+  "js/ts.preferences.includePackageJsonAutoImports": "off",
+  "js/ts.tsserver.experimental.enableProjectDiagnostics": false,
+  "js/ts.tsserver.watchOptions": {
+    "excludeDirectories": ["**/node_modules", "**/dist", "**/.git"]
+  },
+  "vue.server.hybridMode": true
 }

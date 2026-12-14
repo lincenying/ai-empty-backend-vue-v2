@@ -85,7 +85,7 @@ declare interface Window {
     }
     $$lock?: boolean
     $$api: ApiType
-    $$time: NodeJS.Timeout
+    $$time: ReturnType<typeof setTimeout>
     __initialState__: Record<string, any>
     __globalState__: Record<string, any>
     __piniaState__: Record<string, any>

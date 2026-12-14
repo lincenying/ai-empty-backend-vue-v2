@@ -13,6 +13,7 @@
       "~/*": ["./src/*"]
     },
     "resolveJsonModule": true,
+    "types": [],
     "allowImportingTsExtensions": true,
     "strict": true,
     "noFallthroughCasesInSwitch": true,
@@ -24,5 +25,6 @@
     "isolatedModules": true,
     "skipLibCheck": true
   },
-  "include": ["./src/**/*.ts", "./src/**/*.tsx", "./src/**/*.vue", "./src/**/*.d.ts"]
+  "include": ["./src/**/*.ts", "./src/**/*.tsx", "./src/**/*.vue", "./src/**/*.d.ts"],
+  "exclude": ["node_modules", "dist", "docs"]
 }

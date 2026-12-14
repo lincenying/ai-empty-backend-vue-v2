@@ -1,4 +1,6 @@
-import type { ElMessage, ElMessageBox, ElNotification } from 'element-plus'
+import type { ElMessageBox } from 'element-plus/es/components/message-box/index'
+import type { ElMessage } from 'element-plus/es/components/message/index'
+import type { ElNotification } from 'element-plus/es/components/notification/index'
 
 declare module '*.vue' {
     import type { defineComponent } from 'vue'
