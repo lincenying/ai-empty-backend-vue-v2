@@ -12,6 +12,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "lint:ts": "vue-tsc -b --noEmit",
+    "lint:changed": "node scripts/lint-changed.mjs",
     "lint:css": "stylelint '**/*.{css,scss,vue}' --fix",
     "prepare": "node scripts/git-hooks/install.mjs"
   },
